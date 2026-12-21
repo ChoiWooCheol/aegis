@@ -2,22 +2,22 @@
   "market": "NASDAQ_100",
   "currency": "원",
   "initial": 100000000,
-  "asOf": "2026-10-30",
+  "asOf": "2026-12-21",
   "startedAt": "2026-06-05",
-  "equity": 71816687,
-  "cash": 71816687,
+  "equity": 71878390,
+  "cash": 71878390,
   "cashPct": 100.0,
   "stockValue": 0,
-  "returnPct": -28.18,
+  "returnPct": -28.12,
   "positionsCount": 0,
   "rule": "모멘텀 상위 12종목 균등보유 + 현금버퍼 · 월간 리밸런스",
   "stats": {
-    "sharpe": -1.51,
+    "sharpe": -1.28,
     "mdd": -39.3,
-    "trades": 128,
+    "trades": 130,
     "buys": 61,
-    "sells": 67,
-    "winRate": 27
+    "sells": 69,
+    "winRate": 29
   },
   "positions": [],
   "equityHistory": [
@@ -28,513 +28,688 @@
     },
     {
       "date": "2026-06-08",
-      "equity": 100471066,
-      "cash": 5874026
+      "equity": 100471961,
+      "cash": 5279049
     },
     {
       "date": "2026-06-09",
-      "equity": 97375735,
-      "cash": 5874026
+      "equity": 97368149,
+      "cash": 5279049
     },
     {
       "date": "2026-06-10",
-      "equity": 95342070,
-      "cash": 4314671
+      "equity": 95332528,
+      "cash": 3719693
     },
     {
       "date": "2026-06-11",
-      "equity": 103283481,
-      "cash": 3218433
+      "equity": 103359814,
+      "cash": 2619839
     },
     {
       "date": "2026-06-12",
-      "equity": 105544774,
-      "cash": 3218433
+      "equity": 105653782,
+      "cash": 2619839
     },
     {
       "date": "2026-06-15",
-      "equity": 109645822,
-      "cash": 3218433
+      "equity": 109797948,
+      "cash": 2619839
     },
     {
       "date": "2026-06-16",
-      "equity": 104479616,
-      "cash": 3218433
+      "equity": 104591959,
+      "cash": 2619839
     },
     {
       "date": "2026-06-17",
-      "equity": 105048309,
-      "cash": 3218433
+      "equity": 105146281,
+      "cash": 2619839
     },
     {
       "date": "2026-06-18",
-      "equity": 111102174,
-      "cash": 3218433
+      "equity": 111290544,
+      "cash": 2619839
     },
     {
       "date": "2026-06-22",
-      "equity": 115120496,
-      "cash": 3218433
+      "equity": 115344024,
+      "cash": 2619839
     },
     {
       "date": "2026-06-23",
-      "equity": 107303395,
-      "cash": 3218433
+      "equity": 107416106,
+      "cash": 2619839
     },
     {
       "date": "2026-06-24",
-      "equity": 106480035,
-      "cash": 3218433
+      "equity": 106572159,
+      "cash": 2619839
     },
     {
       "date": "2026-06-25",
-      "equity": 113634075,
-      "cash": 3218433
+      "equity": 113887589,
+      "cash": 2619839
     },
     {
       "date": "2026-06-26",
-      "equity": 108112853,
-      "cash": 3218433
+      "equity": 108276536,
+      "cash": 2619839
     },
     {
       "date": "2026-06-29",
-      "equity": 113194087,
-      "cash": 994132
+      "equity": 113331634,
+      "cash": 399951
     },
     {
       "date": "2026-06-30",
-      "equity": 118273972,
-      "cash": 994132
+      "equity": 118497781,
+      "cash": 399951
     },
     {
       "date": "2026-07-01",
-      "equity": 109978742,
-      "cash": 994132
+      "equity": 110118659,
+      "cash": 399951
     },
     {
       "date": "2026-07-02",
-      "equity": 101672565,
-      "cash": 994132
+      "equity": 101707678,
+      "cash": 399951
     },
     {
       "date": "2026-07-06",
-      "equity": 102090971,
-      "cash": 118611
+      "equity": 102088524,
+      "cash": 105870
     },
     {
       "date": "2026-07-07",
-      "equity": 96357061,
-      "cash": 118611
+      "equity": 96323964,
+      "cash": 105870
     },
     {
       "date": "2026-07-08",
-      "equity": 96833468,
-      "cash": 234028
+      "equity": 96851825,
+      "cash": 217477
     },
     {
       "date": "2026-07-09",
-      "equity": 99650265,
-      "cash": 564373
+      "equity": 99720350,
+      "cash": 326922
     },
     {
       "date": "2026-07-10",
-      "equity": 99370814,
-      "cash": 564373
+      "equity": 99451964,
+      "cash": 326922
     },
     {
       "date": "2026-07-13",
-      "equity": 95019253,
-      "cash": 564373
+      "equity": 95055516,
+      "cash": 326922
     },
     {
       "date": "2026-07-14",
-      "equity": 98512881,
-      "cash": 76830
+      "equity": 98567505,
+      "cash": 18393
     },
     {
       "date": "2026-07-15",
-      "equity": 93953480,
-      "cash": 76830
+      "equity": 93990049,
+      "cash": 18393
     },
     {
       "date": "2026-07-16",
-      "equity": 89756087,
-      "cash": 55772
+      "equity": 89764845,
+      "cash": 302784
     },
     {
       "date": "2026-07-17",
-      "equity": 88856769,
-      "cash": 418512
+      "equity": 88893695,
+      "cash": 252304
     },
     {
       "date": "2026-07-20",
-      "equity": 89133356,
-      "cash": 418512
+      "equity": 89195816,
+      "cash": 252304
     },
     {
       "date": "2026-07-21",
-      "equity": 91772769,
-      "cash": 418512
+      "equity": 91929572,
+      "cash": 252304
     },
     {
       "date": "2026-07-22",
-      "equity": 91223126,
-      "cash": 418512
+      "equity": 91397615,
+      "cash": 252304
     },
     {
       "date": "2026-07-23",
-      "equity": 90367103,
-      "cash": 418512
+      "equity": 90549200,
+      "cash": 252304
     },
     {
       "date": "2026-07-24",
-      "equity": 87442231,
-      "cash": 796337
+      "equity": 87565152,
+      "cash": 357977
     },
     {
       "date": "2026-07-27",
-      "equity": 84576666,
-      "cash": 796337
+      "equity": 84662428,
+      "cash": 357977
     },
     {
       "date": "2026-07-28",
-      "equity": 80782922,
-      "cash": 1735676
+      "equity": 80719016,
+      "cash": 46313
     },
     {
       "date": "2026-07-29",
-      "equity": 78764272,
-      "cash": 115988
+      "equity": 78685137,
+      "cash": 60851
     },
     {
       "date": "2026-07-30",
-      "equity": 82980199,
-      "cash": 212419
+      "equity": 83036953,
+      "cash": 247849
     },
     {
       "date": "2026-07-31",
-      "equity": 81723326,
-      "cash": 212419
+      "equity": 81776252,
+      "cash": 247849
     },
     {
       "date": "2026-08-03",
-      "equity": 83413716,
-      "cash": 238893
+      "equity": 83434205,
+      "cash": 278577
     },
     {
       "date": "2026-08-04",
-      "equity": 87068008,
-      "cash": 238893
+      "equity": 87011530,
+      "cash": 278577
     },
     {
       "date": "2026-08-05",
-      "equity": 85614414,
-      "cash": 238893
+      "equity": 85410596,
+      "cash": 278577
     },
     {
       "date": "2026-08-06",
-      "equity": 82270264,
-      "cash": 238893
+      "equity": 82020180,
+      "cash": 278577
     },
     {
       "date": "2026-08-07",
-      "equity": 82733188,
-      "cash": 1095234
+      "equity": 82442629,
+      "cash": 163901
     },
     {
       "date": "2026-08-10",
-      "equity": 82769456,
-      "cash": 1095234
+      "equity": 82453375,
+      "cash": 163901
     },
     {
       "date": "2026-08-11",
-      "equity": 83210146,
-      "cash": 1095234
+      "equity": 82904869,
+      "cash": 163901
     },
     {
       "date": "2026-08-12",
-      "equity": 84617983,
-      "cash": 1095234
+      "equity": 84321491,
+      "cash": 163901
     },
     {
       "date": "2026-08-13",
-      "equity": 85749957,
-      "cash": 1095234
+      "equity": 85455536,
+      "cash": 163901
     },
     {
       "date": "2026-08-14",
-      "equity": 85404103,
-      "cash": 595164
+      "equity": 85158494,
+      "cash": 248361
     },
     {
       "date": "2026-08-17",
-      "equity": 86013777,
-      "cash": 595164
+      "equity": 85704188,
+      "cash": 248361
     },
     {
       "date": "2026-08-18",
-      "equity": 82782755,
-      "cash": 595164
+      "equity": 82500980,
+      "cash": 248361
     },
     {
       "date": "2026-08-19",
-      "equity": 79405811,
-      "cash": 595164
+      "equity": 79120227,
+      "cash": 248361
     },
     {
       "date": "2026-08-20",
-      "equity": 77840388,
-      "cash": 595164
+      "equity": 77547241,
+      "cash": 248361
     },
     {
       "date": "2026-08-21",
-      "equity": 78326033,
-      "cash": 834871
+      "equity": 78039110,
+      "cash": 476729
     },
     {
       "date": "2026-08-24",
-      "equity": 75596715,
-      "cash": 834871
+      "equity": 75322850,
+      "cash": 476729
     },
     {
       "date": "2026-08-25",
-      "equity": 76044631,
-      "cash": 802411
+      "equity": 75791000,
+      "cash": 551651
     },
     {
       "date": "2026-08-26",
-      "equity": 76776496,
-      "cash": 1140817
+      "equity": 76527985,
+      "cash": 890057
     },
     {
       "date": "2026-08-27",
-      "equity": 79360625,
-      "cash": 1140817
+      "equity": 79110907,
+      "cash": 890057
     },
     {
       "date": "2026-08-28",
-      "equity": 77564122,
-      "cash": 1140817
+      "equity": 77306680,
+      "cash": 890057
     },
     {
       "date": "2026-08-31",
-      "equity": 78510043,
-      "cash": 688465
+      "equity": 78263450,
+      "cash": 429101
     },
     {
       "date": "2026-09-01",
-      "equity": 75676908,
-      "cash": 688465
+      "equity": 75403560,
+      "cash": 429101
     },
     {
       "date": "2026-09-02",
-      "equity": 74890239,
-      "cash": 480643
+      "equity": 74606498,
+      "cash": 211745
     },
     {
       "date": "2026-09-03",
-      "equity": 74364544,
-      "cash": 719806
+      "equity": 74077957,
+      "cash": 450908
     },
     {
       "date": "2026-09-04",
-      "equity": 76051739,
-      "cash": 719806
+      "equity": 75803864,
+      "cash": 450908
     },
     {
       "date": "2026-09-08",
-      "equity": 76005862,
-      "cash": 356368
+      "equity": 75844941,
+      "cash": 150335
     },
     {
       "date": "2026-09-09",
-      "equity": 76053670,
-      "cash": 320100
+      "equity": 75904668,
+      "cash": 86370
     },
     {
       "date": "2026-09-10",
-      "equity": 73885290,
-      "cash": 320100
+      "equity": 73737684,
+      "cash": 86370
     },
     {
       "date": "2026-09-11",
-      "equity": 73743426,
-      "cash": 320100
+      "equity": 73633291,
+      "cash": 86370
     },
     {
       "date": "2026-09-14",
-      "equity": 72978649,
-      "cash": 320100
+      "equity": 72866170,
+      "cash": 86370
     },
     {
       "date": "2026-09-15",
-      "equity": 73074175,
-      "cash": 87984
+      "equity": 72984647,
+      "cash": 73613
     },
     {
       "date": "2026-09-16",
-      "equity": 74844080,
-      "cash": 87984
+      "equity": 74769787,
+      "cash": 73613
     },
     {
       "date": "2026-09-17",
-      "equity": 77401681,
-      "cash": 87984
+      "equity": 77341222,
+      "cash": 73613
     },
     {
       "date": "2026-09-18",
-      "equity": 79139970,
-      "cash": 87984
+      "equity": 79037722,
+      "cash": 73613
     },
     {
       "date": "2026-09-21",
-      "equity": 82454487,
-      "cash": 87984
+      "equity": 82436474,
+      "cash": 73613
     },
     {
       "date": "2026-09-22",
-      "equity": 83164634,
-      "cash": 87984
+      "equity": 83123368,
+      "cash": 73613
     },
     {
       "date": "2026-09-23",
-      "equity": 81622998,
-      "cash": 87984
+      "equity": 81610108,
+      "cash": 73613
     },
     {
       "date": "2026-09-24",
-      "equity": 82396361,
-      "cash": 235376
+      "equity": 82423814,
+      "cash": 16087
     },
     {
       "date": "2026-09-25",
-      "equity": 82259226,
-      "cash": 235376
+      "equity": 82281045,
+      "cash": 16087
     },
     {
       "date": "2026-09-28",
-      "equity": 80685984,
-      "cash": 235376
+      "equity": 80696908,
+      "cash": 16087
     },
     {
       "date": "2026-09-29",
-      "equity": 81693420,
-      "cash": 235376
+      "equity": 81698659,
+      "cash": 16087
     },
     {
       "date": "2026-09-30",
-      "equity": 82050817,
-      "cash": 235376
+      "equity": 82056754,
+      "cash": 16087
     },
     {
       "date": "2026-10-01",
-      "equity": 83682534,
-      "cash": 235376
+      "equity": 83678572,
+      "cash": 16087
     },
     {
       "date": "2026-10-02",
-      "equity": 83628430,
-      "cash": 235376
+      "equity": 83672647,
+      "cash": 16087
     },
     {
       "date": "2026-10-05",
-      "equity": 82745068,
-      "cash": 235376
+      "equity": 82788230,
+      "cash": 16087
     },
     {
       "date": "2026-10-06",
-      "equity": 82846650,
-      "cash": 235376
+      "equity": 82928579,
+      "cash": 16087
     },
     {
       "date": "2026-10-07",
-      "equity": 81796698,
-      "cash": 138991
+      "equity": 81866444,
+      "cash": 60550
     },
     {
       "date": "2026-10-08",
-      "equity": 79698638,
-      "cash": 138991
+      "equity": 79770518,
+      "cash": 60550
     },
     {
       "date": "2026-10-09",
-      "equity": 81480155,
-      "cash": 138991
+      "equity": 81554816,
+      "cash": 60550
     },
     {
       "date": "2026-10-12",
-      "equity": 78414696,
-      "cash": 138991
+      "equity": 78492783,
+      "cash": 60550
     },
     {
       "date": "2026-10-13",
-      "equity": 77509552,
-      "cash": 138991
+      "equity": 77576668,
+      "cash": 60550
     },
     {
       "date": "2026-10-14",
-      "equity": 74484569,
-      "cash": 138991
+      "equity": 74546999,
+      "cash": 60550
     },
     {
       "date": "2026-10-15",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-16",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-19",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-20",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-21",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-22",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-23",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-26",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-27",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-28",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-29",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
     },
     {
       "date": "2026-10-30",
-      "equity": 71816687,
-      "cash": 71816687
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-02",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-03",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-04",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-05",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-06",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-09",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-10",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-11",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-12",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-13",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-16",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-17",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-18",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-19",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-20",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-23",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-24",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-25",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-27",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 71878390,
+      "cash": 71878390
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 71878390,
+      "cash": 71878390
     }
   ],
   "tradeLog": [
@@ -543,10 +718,10 @@
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매도",
-      "price": 368575.72,
-      "shares": 13,
-      "amount": 4781901,
-      "pnl": -838514,
+      "price": 367988.55,
+      "shares": 14,
+      "amount": 5141536,
+      "pnl": -901576,
       "reason": "레짐 현금화(약세장)"
     },
     {
@@ -620,10 +795,10 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매도",
-      "price": 1759443.83,
-      "shares": 3,
-      "amount": 5267775,
-      "pnl": -776856,
+      "price": 219930.48,
+      "shares": 23,
+      "amount": 5048284,
+      "pnl": -764468,
       "reason": "레짐 현금화(약세장)"
     },
     {
@@ -645,7 +820,7 @@
       "price": 723248.99,
       "shares": 8,
       "amount": 5774420,
-      "pnl": 416338,
+      "pnl": 456214,
       "reason": "레짐 현금화(약세장)"
     },
     {
@@ -672,12 +847,23 @@
     },
     {
       "date": "2026-10-07",
+      "name": "Sandisk",
+      "ticker": "SNDK",
+      "type": "매수",
+      "price": 271297.35,
+      "shares": 1,
+      "amount": 271840,
+      "pnl": null,
+      "reason": "Buy신호 진입/추가"
+    },
+    {
+      "date": "2026-10-07",
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매수",
-      "price": 431476.66,
-      "shares": 13,
-      "amount": 5620415,
+      "price": 430789.29,
+      "shares": 14,
+      "amount": 6043112,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -753,9 +939,9 @@
       "ticker": "AMD",
       "type": "매도",
       "price": 850426.78,
-      "shares": 1,
-      "amount": 848726,
-      "pnl": 178966,
+      "shares": 2,
+      "amount": 1697452,
+      "pnl": 367900,
       "reason": "비중 조절"
     },
     {
@@ -763,10 +949,10 @@
       "name": "Regeneron Pharmaceuticals",
       "ticker": "REGN",
       "type": "매도",
-      "price": 988795.08,
+      "price": 987788.47,
       "shares": 5,
-      "amount": 4934087,
-      "pnl": -459163,
+      "amount": 4929064,
+      "pnl": -458696,
       "reason": "Buy신호 이탈"
     },
     {
@@ -774,10 +960,10 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매도",
-      "price": 692524.96,
+      "price": 691483.13,
       "shares": 8,
-      "amount": 5529119,
-      "pnl": 531598,
+      "amount": 5520801,
+      "pnl": 530798,
       "reason": "Buy신호 이탈"
     },
     {
@@ -808,9 +994,9 @@
       "ticker": "ABNB",
       "type": "매도",
       "price": 205328.75,
-      "shares": 24,
-      "amount": 4918034,
-      "pnl": -546631,
+      "shares": 23,
+      "amount": 4713116,
+      "pnl": -523854,
       "reason": "손절(-10%)"
     },
     {
@@ -819,8 +1005,8 @@
       "ticker": "ABNB",
       "type": "매수",
       "price": 227239.89,
-      "shares": 24,
-      "amount": 5464665,
+      "shares": 23,
+      "amount": 5236970,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -829,10 +1015,10 @@
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매도",
-      "price": 374502.54,
+      "price": 373905.92,
       "shares": 14,
-      "amount": 5232549,
-      "pnl": -688542,
+      "amount": 5224214,
+      "pnl": -687445,
       "reason": "손절(-10%)"
     },
     {
@@ -840,9 +1026,9 @@
       "name": "Regeneron Pharmaceuticals",
       "ticker": "REGN",
       "type": "매수",
-      "price": 1076497.17,
+      "price": 1075401.27,
       "shares": 5,
-      "amount": 5393251,
+      "amount": 5387760,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -862,10 +1048,10 @@
       "name": "Amgen",
       "ticker": "AMGN",
       "type": "매도",
-      "price": 526403.27,
+      "price": 523380.29,
       "shares": 11,
-      "amount": 5778855,
-      "pnl": -904227,
+      "amount": 5745669,
+      "pnl": -836620,
       "reason": "손절(-10%)"
     },
     {
@@ -884,9 +1070,9 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매수",
-      "price": 623443.31,
+      "price": 622505.39,
       "shares": 8,
-      "amount": 4997522,
+      "amount": 4990003,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -895,9 +1081,9 @@
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매수",
-      "price": 422090.9,
+      "price": 421418.47,
       "shares": 14,
-      "amount": 5921091,
+      "amount": 5911658,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -906,11 +1092,22 @@
       "name": "Amgen",
       "ticker": "AMGN",
       "type": "매수",
-      "price": 549385.74,
-      "shares": 1,
-      "amount": 550485,
+      "price": 546230.81,
+      "shares": 2,
+      "amount": 1094647,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
+    },
+    {
+      "date": "2026-09-08",
+      "name": "Sandisk",
+      "ticker": "SNDK",
+      "type": "매도",
+      "price": 297169.13,
+      "shares": 2,
+      "amount": 593150,
+      "pnl": 89430,
+      "reason": "비중 조절"
     },
     {
       "date": "2026-09-08",
@@ -950,10 +1147,10 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매도",
-      "price": 644927.02,
+      "price": 644584.77,
       "shares": 9,
-      "amount": 5792735,
-      "pnl": -191334,
+      "amount": 5789660,
+      "pnl": -191232,
       "reason": "Buy신호 이탈"
     },
     {
@@ -994,10 +1191,10 @@
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매도",
-      "price": 399764.0,
+      "price": 399127.14,
       "shares": 15,
-      "amount": 5984467,
-      "pnl": -675356,
+      "amount": 5974933,
+      "pnl": -674280,
       "reason": "손절(-10%)"
     },
     {
@@ -1016,10 +1213,10 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매도",
-      "price": 636789.43,
+      "price": 635831.44,
       "shares": 9,
-      "amount": 5719643,
-      "pnl": -783563,
+      "amount": 5711038,
+      "pnl": -782383,
       "reason": "손절(-10%)"
     },
     {
@@ -1027,8 +1224,8 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매수",
-      "price": 2010855.31,
-      "shares": 3,
+      "price": 251356.91,
+      "shares": 24,
       "amount": 6044631,
       "pnl": null,
       "reason": "여유현금 신규매수"
@@ -1049,9 +1246,9 @@
       "name": "Amgen",
       "ticker": "AMGN",
       "type": "매수",
-      "price": 612035.7,
-      "shares": 10,
-      "amount": 6132598,
+      "price": 608520.97,
+      "shares": 9,
+      "amount": 5487642,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1071,10 +1268,10 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매도",
-      "price": 2117657.74,
-      "shares": 3,
-      "amount": 6340267,
-      "pnl": -674092,
+      "price": 264707.22,
+      "shares": 22,
+      "amount": 5811912,
+      "pnl": -617918,
       "reason": "손절(-10%)"
     },
     {
@@ -1082,10 +1279,10 @@
       "name": "KLA Corporation",
       "ticker": "KLAC",
       "type": "매도",
-      "price": 254860.69,
+      "price": 254475.85,
       "shares": 24,
-      "amount": 6104423,
-      "pnl": -659535,
+      "amount": 6095206,
+      "pnl": -658539,
       "reason": "손절(-10%)"
     },
     {
@@ -1104,9 +1301,9 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매수",
-      "price": 663569.34,
+      "price": 663217.19,
       "shares": 9,
-      "amount": 5984068,
+      "amount": 5980893,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1115,10 +1312,10 @@
       "name": "Ross Stores",
       "ticker": "ROST",
       "type": "매도",
-      "price": 338489.95,
+      "price": 337724.45,
       "shares": 19,
-      "amount": 6418447,
-      "pnl": -428738,
+      "amount": 6403931,
+      "pnl": -427768,
       "reason": "손절(-10%)"
     },
     {
@@ -1137,9 +1334,9 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매수",
-      "price": 2333452.81,
-      "shares": 3,
-      "amount": 7014359,
+      "price": 291681.6,
+      "shares": 22,
+      "amount": 6429829,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1159,9 +1356,9 @@
       "name": "Ross Stores",
       "ticker": "ROST",
       "type": "매수",
-      "price": 359658.82,
+      "price": 358845.44,
       "shares": 19,
-      "amount": 6847185,
+      "amount": 6831699,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1170,9 +1367,9 @@
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매수",
-      "price": 443101.98,
+      "price": 442396.12,
       "shares": 15,
-      "amount": 6659823,
+      "amount": 6649214,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1181,9 +1378,9 @@
       "name": "KLA Corporation",
       "ticker": "KLAC",
       "type": "매수",
-      "price": 281269.05,
+      "price": 280844.35,
       "shares": 24,
-      "amount": 6763958,
+      "amount": 6753745,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1193,9 +1390,9 @@
       "ticker": "CSCO",
       "type": "매도",
       "price": 172680.49,
-      "shares": 5,
-      "amount": 861676,
-      "pnl": -33396,
+      "shares": 4,
+      "amount": 689341,
+      "pnl": -26717,
       "reason": "비중 조절"
     },
     {
@@ -1203,9 +1400,9 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매수",
-      "price": 766639.18,
+      "price": 765485.81,
       "shares": 1,
-      "amount": 768172,
+      "amount": 767017,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1222,24 +1419,13 @@
     },
     {
       "date": "2026-08-07",
-      "name": "Advanced Micro Devices",
-      "ticker": "AMD",
-      "type": "매수",
-      "price": 708220.09,
-      "shares": 1,
-      "amount": 709637,
-      "pnl": null,
-      "reason": "Buy신호 진입/추가"
-    },
-    {
-      "date": "2026-08-07",
       "name": "CrowdStrike",
       "ticker": "CRWD",
       "type": "매도",
       "price": 304123.3,
-      "shares": 2,
-      "amount": 607030,
-      "pnl": 74874,
+      "shares": 1,
+      "amount": 303515,
+      "pnl": 37437,
       "reason": "비중 조절"
     },
     {
@@ -1270,9 +1456,9 @@
       "ticker": "INTC",
       "type": "매도",
       "price": 145543.97,
-      "shares": 44,
-      "amount": 6391127,
-      "pnl": 844853,
+      "shares": 31,
+      "amount": 4502839,
+      "pnl": 595238,
       "reason": "Buy신호 이탈"
     },
     {
@@ -1291,10 +1477,10 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매도",
-      "price": 650422.38,
-      "shares": 8,
-      "amount": 5192972,
-      "pnl": -153215,
+      "price": 650077.2,
+      "shares": 9,
+      "amount": 5838993,
+      "pnl": -172275,
       "reason": "Buy신호 이탈"
     },
     {
@@ -1302,9 +1488,9 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매수",
-      "price": 715448.23,
+      "price": 714371.85,
       "shares": 8,
-      "amount": 5735033,
+      "amount": 5726405,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1313,10 +1499,10 @@
       "name": "Apple Inc.",
       "ticker": "AAPL",
       "type": "매도",
-      "price": 444081.0,
+      "price": 443743.84,
       "shares": 13,
-      "amount": 5761507,
-      "pnl": -663655,
+      "amount": 5757133,
+      "pnl": -663150,
       "reason": "손절(-10%)"
     },
     {
@@ -1325,8 +1511,8 @@
       "ticker": "AMD",
       "type": "매수",
       "price": 663448.81,
-      "shares": 8,
-      "amount": 5318206,
+      "shares": 10,
+      "amount": 6647757,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1346,10 +1532,10 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매도",
-      "price": 1637002.27,
-      "shares": 3,
-      "amount": 4901185,
-      "pnl": -265127,
+      "price": 204625.28,
+      "shares": 31,
+      "amount": 6330697,
+      "pnl": -342456,
       "reason": "손절(-10%)"
     },
     {
@@ -1357,10 +1543,10 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매도",
-      "price": 695127.97,
+      "price": 694082.17,
       "shares": 9,
-      "amount": 6243639,
-      "pnl": -421944,
+      "amount": 6234246,
+      "pnl": -421310,
       "reason": "손절(-10%)"
     },
     {
@@ -1369,8 +1555,8 @@
       "ticker": "INTC",
       "type": "매수",
       "price": 125800.06,
-      "shares": 44,
-      "amount": 5546273,
+      "shares": 31,
+      "amount": 3907602,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1390,9 +1576,9 @@
       "name": "Apple Inc.",
       "ticker": "AAPL",
       "type": "매수",
-      "price": 493256.68,
+      "price": 492882.15,
       "shares": 13,
-      "amount": 6425161,
+      "amount": 6420283,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1412,10 +1598,10 @@
       "name": "KLA Corporation",
       "ticker": "KLAC",
       "type": "매도",
-      "price": 257833.41,
+      "price": 257444.1,
       "shares": 24,
-      "amount": 6175626,
-      "pnl": -1404380,
+      "amount": 6166301,
+      "pnl": -1402259,
       "reason": "손절(-10%)"
     },
     {
@@ -1435,8 +1621,8 @@
       "ticker": "CRWD",
       "type": "매수",
       "price": 265546.9,
-      "shares": 25,
-      "amount": 6651950,
+      "shares": 24,
+      "amount": 6385872,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1445,9 +1631,9 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매수",
-      "price": 1718666.68,
-      "shares": 3,
-      "amount": 5166312,
+      "price": 214833.33,
+      "shares": 31,
+      "amount": 6673153,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1467,10 +1653,10 @@
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매도",
-      "price": 402542.34,
+      "price": 401901.07,
       "shares": 16,
-      "amount": 6427796,
-      "pnl": -1496916,
+      "amount": 6417556,
+      "pnl": -1494531,
       "reason": "손절(-10%)"
     },
     {
@@ -1490,9 +1676,9 @@
       "ticker": "CRWD",
       "type": "매도",
       "price": 272697.41,
-      "shares": 17,
-      "amount": 4626584,
-      "pnl": -618117,
+      "shares": 16,
+      "amount": 4354432,
+      "pnl": -581757,
       "reason": "손절(-10%)"
     },
     {
@@ -1500,9 +1686,9 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매수",
-      "price": 666939.51,
-      "shares": 8,
-      "amount": 5346187,
+      "price": 666585.57,
+      "shares": 9,
+      "amount": 6011269,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1525,7 +1711,7 @@
       "price": 1216207.08,
       "shares": 5,
       "amount": 6068873,
-      "pnl": -1236049,
+      "pnl": -1236048,
       "reason": "손절(-10%)"
     },
     {
@@ -1533,10 +1719,10 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매도",
-      "price": 2018933.32,
-      "shares": 3,
-      "amount": 6044686,
-      "pnl": -1590615,
+      "price": 252366.66,
+      "shares": 25,
+      "amount": 6296548,
+      "pnl": -1656890,
       "reason": "손절(-10%)"
     },
     {
@@ -1545,8 +1731,8 @@
       "ticker": "CRWD",
       "type": "매수",
       "price": 307896.04,
-      "shares": 17,
-      "amount": 5244701,
+      "shares": 16,
+      "amount": 4936189,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1566,10 +1752,10 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매도",
-      "price": 723071.66,
+      "price": 722687.98,
       "shares": 8,
-      "amount": 5773004,
-      "pnl": -1384593,
+      "amount": 5769941,
+      "pnl": -1383857,
       "reason": "손절(-10%)"
     },
     {
@@ -1589,8 +1775,8 @@
       "ticker": "CSCO",
       "type": "매수",
       "price": 178656.97,
-      "shares": 46,
-      "amount": 8234657,
+      "shares": 45,
+      "amount": 8055643,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1632,10 +1818,10 @@
       "name": "KLA Corporation",
       "ticker": "KLAC",
       "type": "매도",
-      "price": 358925.04,
+      "price": 358383.07,
       "shares": 2,
-      "amount": 716414,
-      "pnl": 84747,
+      "amount": 715333,
+      "pnl": 84619,
       "reason": "비중 조절"
     },
     {
@@ -1654,10 +1840,10 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매도",
-      "price": 942059.12,
+      "price": 940641.78,
       "shares": 2,
-      "amount": 1880350,
-      "pnl": 399109,
+      "amount": 1877521,
+      "pnl": 398509,
       "reason": "비중 조절"
     },
     {
@@ -1665,11 +1851,22 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매수",
-      "price": 892913.76,
+      "price": 892439.85,
       "shares": 8,
-      "amount": 7157597,
+      "amount": 7153798,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
+    },
+    {
+      "date": "2026-07-09",
+      "name": "Sandisk",
+      "ticker": "SNDK",
+      "type": "매도",
+      "price": 344946.1,
+      "shares": 1,
+      "amount": 344256,
+      "pnl": 26119,
+      "reason": "비중 조절"
     },
     {
       "date": "2026-07-09",
@@ -1677,9 +1874,9 @@
       "ticker": "CRWD",
       "type": "매도",
       "price": 283088.31,
-      "shares": 26,
-      "amount": 7345575,
-      "pnl": -213147,
+      "shares": 24,
+      "amount": 6780531,
+      "pnl": -196751,
       "reason": "Buy신호 이탈"
     },
     {
@@ -1709,10 +1906,10 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매도",
-      "price": 799189.83,
+      "price": 798765.73,
       "shares": 9,
-      "amount": 7178323,
-      "pnl": -1133639,
+      "amount": 7174514,
+      "pnl": -1133036,
       "reason": "손절(-10%)"
     },
     {
@@ -1732,8 +1929,8 @@
       "ticker": "CRWD",
       "type": "매수",
       "price": 290139.8,
-      "shares": 26,
-      "amount": 7558722,
+      "shares": 24,
+      "amount": 6977282,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1753,9 +1950,9 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매수",
-      "price": 921707.88,
+      "price": 921218.67,
       "shares": 9,
-      "amount": 8311962,
+      "amount": 8307550,
       "pnl": null,
       "reason": "여유현금 신규매수"
     },
@@ -1764,9 +1961,9 @@
       "name": "Monolithic Power Systems",
       "ticker": "MPWR",
       "type": "매도",
-      "price": 2033286.99,
+      "price": 2033287.18,
       "shares": 3,
-      "amount": 6087661,
+      "amount": 6087662,
       "pnl": -1178477,
       "reason": "손절(-10%)"
     },
@@ -1786,10 +1983,10 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매도",
-      "price": 758880.53,
+      "price": 758477.85,
       "shares": 9,
-      "amount": 6816265,
-      "pnl": -754132,
+      "amount": 6812648,
+      "pnl": -753731,
       "reason": "손절(-10%)"
     },
     {
@@ -1830,9 +2027,9 @@
       "name": "KLA Corporation",
       "ticker": "KLAC",
       "type": "매수",
-      "price": 315203.18,
+      "price": 314727.22,
       "shares": 26,
-      "amount": 8211673,
+      "amount": 8199273,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1841,9 +2038,9 @@
       "name": "Monolithic Power Systems",
       "ticker": "MPWR",
       "type": "매수",
-      "price": 2417211.62,
+      "price": 2417211.81,
       "shares": 3,
-      "amount": 7266138,
+      "amount": 7266139,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1852,9 +2049,9 @@
       "name": "Applied Materials",
       "ticker": "AMAT",
       "type": "매수",
-      "price": 739142.09,
+      "price": 738030.13,
       "shares": 11,
-      "amount": 8146824,
+      "amount": 8134568,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1863,9 +2060,9 @@
       "name": "Lam Research",
       "ticker": "LRCX",
       "type": "매수",
-      "price": 494305.9,
+      "price": 493518.44,
       "shares": 16,
-      "amount": 7924712,
+      "amount": 7912088,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1907,9 +2104,9 @@
       "name": "Western Digital",
       "ticker": "WDC",
       "type": "매수",
-      "price": 839476.23,
+      "price": 839030.74,
       "shares": 9,
-      "amount": 7570397,
+      "amount": 7566379,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     },
@@ -1929,7 +2126,7 @@
       "name": "Micron Technology",
       "ticker": "MU",
       "type": "매수",
-      "price": 1458068.27,
+      "price": 1458068.17,
       "shares": 5,
       "amount": 7304922,
       "pnl": null,
@@ -1940,9 +2137,9 @@
       "name": "Sandisk",
       "ticker": "SNDK",
       "type": "매수",
-      "price": 2540020.29,
-      "shares": 3,
-      "amount": 7635301,
+      "price": 317502.54,
+      "shares": 26,
+      "amount": 8271576,
       "pnl": null,
       "reason": "Buy신호 진입/추가"
     }
